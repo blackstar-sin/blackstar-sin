@@ -1,4 +1,1 @@
-# $\color{#840000}\textsf{Currently getting into BlackStar Theater Starless...}$
-
-<img width="1080" height="1918" alt="image" src="https://github.com/user-attachments/assets/82d75462-d85a-4d3a-af52-045263b2ed4e" />
-
+<img width="1931" height="2937" alt="image" src="https://github.com/user-attachments/assets/958ae6ba-263f-4fc7-adb9-944b5eea060e" />
