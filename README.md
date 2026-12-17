@@ -1,6 +1,5 @@
-<img width="219" height="80" alt="image" src="https://github.com/user-attachments/assets/f59cb78b-6495-4af4-897a-f3de41743c9e" />
+<img width="1280" height="540" alt="brandbird" src="https://github.com/user-attachments/assets/8375ae02-0024-4ed7-a08b-d2e71592def9" />
 
-# WHO ARE YOU PEOPLE
 
 
 
